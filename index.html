@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Mind Log</title>
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+</head>
+
+<body>
+
+  <div class="app">
+
+    <h1>🌿 Mind Log</h1>
+    <p class="subtitle">今日の気分を記録する心理ログ</p>
+
+    <div class="input-area">
+
+      <label>日付</label>
+      <input type="date" id="date">
+
+      <label>タイトル</label>
+      <input type="text" id="title" placeholder="例：少し前向き">
+
+      <label>今日の気分</label>
+      <select id="mood">
+        <option value="😊">😊 うれしい</option>
+        <option value="😢">😢 かなしい</option>
+        <option value="😡">😡 イライラ</option>
+        <option value="😴">😴 つかれた</option>
+        <option value="🌿">🌿 おだやか</option>
+      </select>
+
+      <label>本文</label>
+      <textarea id="text" placeholder="今日感じたことを書いてみよう"></textarea>
+
+      <div class="button-area">
+        <button id="save">保存</button>
+        <button id="clear">全て削除</button>
+      </div>
+
+    </div>
+
+    <h2>保存ログ</h2>
+
+    <ul id="list"></ul>
+
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+
+</html>
